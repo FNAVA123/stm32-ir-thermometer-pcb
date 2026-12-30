@@ -1,0 +1,5 @@
+(version 1)
+(rule "R12_4L_MinTrack" (constraint track_width (min 0.15mm)))
+(rule "R12_4L_MinClearance" (constraint clearance (min 0.15mm)))
+(rule "R12_4L_EdgeClearance" (constraint edge_clearance (min 0.30mm)))
+(rule "R12_4L_MinVia" (constraint via_diameter (min 0.50mm)) (constraint hole_size (min 0.30mm)))

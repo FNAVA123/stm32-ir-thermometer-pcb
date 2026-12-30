@@ -1,0 +1,6 @@
+IR R12 · Control de serigrafía
+Se compararon los trazos de los Gerbers de serigrafía con las pistas de la misma cara y las vías pasantes, incluyendo anchos y diámetros. Se usaron discos envolventes para los puntos circulares. No se incluyen los planos de cobre ni las pistas de otras capas.
+Umbral de diseño de 0,15 mm.
+F.SilkS — 99 primitivas, separación mínima de 0,355 mm.
+B.SilkS — 346 primitivas, separación mínima de 0,345 mm.
+Sin solapamientos. Repetir al modificar la placa.

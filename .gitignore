@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.kicad_prl
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.lck
+*.bak
+*~
+_autosave-*
+fp-info-cache
+~*.kicad_*.lck
+__pycache__/
+.venv/
+simulation/*.log
+simulation/*.cir
